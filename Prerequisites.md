@@ -1,6 +1,6 @@
 To follow this tutorial, you will need the following:
 
-* A Computer to customise the Toolchain running Docker (https://docs.docker.com/install/)
+* A Computer to customise the Toolchain running Docker                               (https://docs.docker.com/install/)
 
 * A free IBM Cloud Account (https://cloud.ibm.com/login)
 
