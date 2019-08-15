@@ -8,8 +8,8 @@ Copy this three files in the sshimage folder on your desktop.
 Now open the command line interface and navigate into this folder. Run the command `docker build .`. Docker creates an image with a small linux version and your keys in place. With the command `docker image ls` you should be able to see your newly created image. 
 
 Next you have to 
-tag (docker tag <local_image> us.icr.io/<my_namespace>/<my_repo>:<my_tag>) and 
-upload (docker push us.icr.io/<my_namespace>/<my_repo>:<my_tag>) 
+tag (`docker tag <local_image> us.icr.io/<my_namespace>/<my_repo>:<my_tag>`) and 
+upload (`docker push us.icr.io/<my_namespace>/<my_repo>:<my_tag>`) 
 your image to the the IBM Container Registry.
 
 More details: https://cloud.ibm.com/kubernetes/registry/main/start
