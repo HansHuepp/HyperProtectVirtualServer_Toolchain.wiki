@@ -1,6 +1,6 @@
 Go to  https://cloud.ibm.com/devops/ and create a  Cloud Foundry Toolchain.
 Set the Git Repository with the code you want to use and enter an API-Key (if you don't have one you can generate one).
-After creating your Toolchain you should see its dashboard where you can configure multiple elements.
+After creating your Toolchain you should see a dashboard where you can configure multiple elements.
 Klick Button with the label Delivery Pipeline.
 You will see the two stages of your Pipeline.
 
