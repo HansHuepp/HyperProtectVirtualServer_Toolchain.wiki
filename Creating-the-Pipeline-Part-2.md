@@ -41,10 +41,10 @@ For **Info** enter the following script code:
 
 `echo http://$SERVER:9080`
 
-Now go back to your Toolchain overview and press the play button on your Deploy Stage to see if your toolchain.
+Now go back to your Toolchain overview and press the play button on your Deploy Stage to see if your toolchain works.
 It should look like this:
 ![](https://dl.boxcloud.com/api/2.0/internal_files/507912605486/versions/537835270427/representations/png_paged_2048x2048/content/1.png?access_token=1!SJgHIr8zzxLyEyH7K5u0I3DNXkj91R2np16v20SovKbWkPKdXRojQzkEniH3Jk22U0ev6Yb0krepaI2IRQtW23cvujjTglmtRS82-HD1qNEmYTH9NM880dm3VpEz1qeJVNWxKiwJMaaGYO4c2Tw2o8A6m6CLm2Ycc-3a3IoQUeKH_5zSVgR1lT_PyCgiuNcMGAuKrU_OZdQLspaQq-gKb40QHyC_ZUjPmGrjYONKt8P0Xp1zUDBuZ04VGR8EOz9vdbZLRau_9gk6_9H2smHMHyeKV0SgYDIcPHQhpbAkEKSSoDnoYwmJPUcWtmYXQnfh5TtjZCXJc-9xFg4OJJ9JbG27Agv1zQNul_XhUj0NbbOtN4Ld5bCnkIwRqzPluanEAlHNff860oxKmAb2-YLMdz6CqHjxQsEWuzZouvPvKgOJgCqhlZXzmZd47b5C0jdRFqmNLwT1DF9KI96L6imkGI50i-sqgCemTmBguGfeqNvqnsEq_dkJ5bmbmLm0nN2dlA71poB4nXaG8C9YMgOsg0qHjTJ7_-by_TpTVragwNI7BbEDd8RD2fjyI-830xQRXw..&box_client_name=box-content-preview&box_client_version=2.16.0)
 
 After it finished you should be able to klick on Info in the list of your stages to see your logs. There will be a link to the AcmeAir website running on your Hyper Protect Virtual Server.
 
-You can easily at more Server by simply duplicating the Deploy Stage and changing the IP address in the Environment properties to your new Server.
+You can easily at more Servers by simply duplicating the Deploy Stage and changing the IP address in the Environment properties to your new Server.
