@@ -1,4 +1,4 @@
-Welcome to the HPVS_Toolchain wiki!
+Welcome to the HyperProtectVirtualServer_Toolchain!
 
 IBM Cloud Toolchain Solution for deploying a demo application on an IBM Hyper Protect Virtual Server or other custom Servers
 
