@@ -4,10 +4,6 @@ IBM Cloud Continuous Delivery includes Delivery Pipelines to build, test, and de
 
 This Page explains how to deploy with the IBM Delivery Pipelines on custom servers. the following example shows The following example will demonstrate this by using the demo application AcmeAir. Its code will be automatically integrated, dockerized on a custom build-server, uploaded to a private container registry and deployed on multiple custom servers (In this case the IBM Hyper Protect Virtuel Servers). This will all be done while using only the Resources given by a free IBM Cloud Account.
 
-
-
-* [Introduction](https://github.com/HansHuepp/HPVS_Toolchain/wiki/Introduction)
-
 * [Prerequisites](https://github.com/HansHuepp/HPVS_Toolchain/wiki/Prerequisites)
 
 * [Setting up your Hyper Protect Virtual Servers](https://github.com/HansHuepp/HPVS_Toolchain/wiki/Setting-up-your-Hyper-Protect-Virtual-Servers)
