@@ -1,11 +1,11 @@
 Go back to the overview of your pipeline and klick on the gear in the right corner of the **DEPLOY Stage**, then klick on **Configure Stage**.
 
-Now open the tap **Environment properties**. Add a secure property with the name DOCKER_USERNAME and the value iamapikey. Add a secure property with the name DOCKER_PASSWORD and an API-Key as your value (You can generate one here). Add a text property with the name SERVER1 and the IP-Address of your Hyper Protect Server as its value.
+Now open the tap **Environment properties**. Add a secure property with the name DOCKER_USERNAME and the value iamapikey. Add a secure property with the name DOCKER_PASSWORD and an API-Key as your value. Add a text property with the name SERVER1 and the IP-Address of your Hyper Protect Server as its value.
 
 Go back to the JOBS tap.
-Remove the Rolling Deploy Stage. Create four new Deploy Stages and name them Prepare, Deploy, Availability Test and Info. Set all four to use the custom docker image **sshimge**, just like you did in part one. Now we set the code for these four stages.
+Remove the **Rolling Deploy** stage. Create four new Deploy Stages and name them Prepare, Deploy, Availability Test and Info. Set all four to use the custom docker image **sshimge**, just like you did in part one. Now we set the code for these four stages.
 
-For Prepare enter the following script code:
+For **Prepare** enter the following script code:
 
 `ssh -t -t root@$SERVER 'docker stop acmeair_web_001'`
 
@@ -13,7 +13,7 @@ For Prepare enter the following script code:
 
 `ssh -t -t root@$SERVER 'docker ps'`
 
-For Deploy enter the following script code:
+For **Deploy** enter the following script code:
 
 `ssh -t -t root@$SERVER 'docker login -u iamapikey -p $DOCKER_PASSWORD uk.icr.io'`
 
@@ -21,7 +21,7 @@ For Deploy enter the following script code:
 
 `ssh -t -t root@$SERVER 'docker run -d -P -p 9080:9080 --name acmeair_web_001 --link mongo_001:mongo uk.icr.io/hansdocker/acmeair'`
 
-For Availability Test enter the following script code:
+For **Availability Test** enter the following script code:
 
 `#!/bin/bash`
 
@@ -35,7 +35,7 @@ For Availability Test enter the following script code:
 
 `fi`
 
-For Availability Test enter the following script code:
+For **Info** enter the following script code:
 
 `ssh -t -t root@$SERVER 'docker ps'`
 
