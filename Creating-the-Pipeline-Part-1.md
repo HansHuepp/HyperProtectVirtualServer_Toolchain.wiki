@@ -5,13 +5,13 @@ Klick Button with the label Delivery Pipeline.
 You will see the two stages of your Pipeline.
 
 Klick on the gear in the right corner of the **BUILD** Stage, then klick on **Configure Stage**.
-Chose the Custom Docker Image as your **Builder type** and enter the name of the sshimage in your cloud.
+Chose the Custom Docker Image as your **Builder type** and enter the name your sshimage has in your Cloud Container Registry.
 Now klick on **ADD JOB** and select **Deploy**.
-Chose the Custom Docker Image as your **Builder type** and enter the name of the sshimage in your cloud.
+Choose the Custom Docker Image as your **Builder type** and enter the name your sshimage has in your Cloud Container Registry.
 Now open the tap **Environment properties**. Add a secure property with the name **DOCKER_USERNAME** and the value **iamapikey**. Add a secure property with the name **DOCKER_PASSWORD** and an API-Key as your value (You can generate one [here](https://cloud.ibm.com/iam/apikeys)). Add a text property with the name **SERVER1** and the IP-Address of your Hyper Protect Server as its value.
 
 The following steps are specific to the nodejs version of [AcmeAir](https://github.com/acmeair/acmeair-nodejs) but it should be easy to alter these steps for different Programms.
-Go back to Jobs and your Build Stage and enter the following Codelines in the Build Script window:
+Go back to **Jobs** and open your **Build Stage** and enter the following Codelines in the Build Script window:
 
 `ssh -t -t $SERVER_1 'rm -r acmeair-nodejs'`
 
