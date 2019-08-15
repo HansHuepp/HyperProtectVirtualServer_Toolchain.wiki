@@ -47,4 +47,4 @@ It should look like this:
 
 After it finished you should be able to klick on Info in the list of your stages to see your logs. There will be a link to the AcmeAir website running on your Hyper Protect Virtual Server.
 
-You can easily add more Servers by simply duplicating the Deploy Stage and changing the IP address in the Environment properties to your new Server.
+You can easily add more servers by simply duplicating the Deploy Stage and changing the IP address in the Environment properties to your new Server.
