@@ -1,1 +1,0 @@
-If you want to know more about the IBM Delivery Pipeline and Toolchain you can find more information [here](https://cloud.ibm.com/docs/services/ContinuousDelivery?topic=ContinuousDelivery-deliverypipeline_about)
