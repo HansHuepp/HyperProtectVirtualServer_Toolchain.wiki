@@ -2,12 +2,12 @@ Welcome to the HyperProtectVirtualServer_Toolchain!
 
 IBM Cloud Toolchain Solution for deploying a demo application on an IBM Hyper Protect Virtual Server or other custom Servers
 
-# Introduction
+## Introduction
 IBM Cloud Continuous Delivery includes Delivery Pipelines to build, test, and deploy in a repeatable way with minimal human intervention. In a pipeline, sequences of stages retrieve input and run jobs, such as builds, tests, and deployments. Usually the IBM Delivery Pipeline is used to deploy builds on Kubernetes or Cloud Foundry.
 
 This Page explains how to deploy with the IBM Delivery Pipelines on custom servers. The following example will demonstrate this by using the demo application AcmeAir. Its code will be automatically integrated, dockerized on a custom build-server, uploaded to a private container registry and deployed on multiple custom servers (In this case the IBM Hyper Protect Virtuel Servers). This will all be done while using only the resources given by a free IBM Cloud Account.
 
-# Prerequisites 
+## Prerequisites 
 To follow this tutorial, you will need the following:
 
 * A Computer to customise the Toolchain running Docker                               (https://docs.docker.com/install/)
@@ -16,19 +16,17 @@ To follow this tutorial, you will need the following:
 
 * A configured IBM Cloud Container Registry (https://cloud.ibm.com/kubernetes/registry/main/start)
    
-# Estimated time
+## Estimated time
 Around one hour
 
-# Setting up your Hyper Protect Virtual Servers
+## Setting up your Hyper Protect Virtual Servers
 First we create the Server needed to deploy our Software. Setting up a Hyper Protect Virtual Server is really simple. Just open the Command Line Interface of your Computer and generate a SSH-Key-Pair by entering the command ssh-keygen (You might need to install open-ssh bevor doing this). Now you can use the generated Private-Key to create your Hyper Protect Virtual Servers [here](https://cloud.ibm.com/catalog/services/ibm-cloud-hyper-protect-virtual-servers).
-
 
 This process is explained in more detail under:
 * https://cloud.ibm.com/docs/services/hp-virtual-servers?topic=hp-virtual-servers-getting-started-with-hp-virtual-servers
 * https://www.ssh.com/ssh/keygen/#sec-Creating-an-SSH-Key-Pair-for-User-Authentication
 
-
-# Enabling SSH Key login for your IBM Delivery Pipeline
+## Enabling SSH Key login for your IBM Delivery Pipeline
 To enable the toolchain to deploy on custom servers we use a custom docker image running linux, which stores the SSH-Keys. It will be used to send commands onto your server. More on this later.
 
 To generate this docker image download the sshimage folder from this git repository to your Desktop.
@@ -45,8 +43,7 @@ your image to the the IBM Container Registry.
 
 More details: https://cloud.ibm.com/kubernetes/registry/main/start
 
-
-# Creating the Pipeline Part 1
+## Creating the Pipeline Part 1
 Go to  https://cloud.ibm.com/devops/ and create a  Cloud Foundry Toolchain.
 Link the Git Repository with the code you want to use and enter an API-Key (if you don't have one you can generate one).
 After creating your Toolchain you should see a dashboard where you can configure multiple elements.
@@ -78,8 +75,7 @@ Go back to Jobs and your Deploy Stage and enter the following Codelines in the B
 
 Now go back to your Toolchain overview and press the play button on your Build Stage to see if your toolchain is working. After it finished you should see the sshimage in form of a docker image in your IBM Container Registry.
 
-
-# Creating the Pipeline Part 2
+## Creating the Pipeline Part 2
 
 Go back to the overview of your pipeline and klick on the gear in the right corner of the **DEPLOY Stage**, then klick on **Configure Stage**.
 
@@ -134,6 +130,5 @@ You can easily add more servers by simply duplicating the Deploy Stage and chang
 
 This Video shows the function of the code an the toolchain running: https://www.youtube.com/watch?v=CiP9Lvk5480&feature=youtu.be
 
-
-# More information
+## More information
 If you want to know more about the IBM Delivery Pipeline and Toolchain you can find more information [here](https://cloud.ibm.com/docs/services/ContinuousDelivery?topic=ContinuousDelivery-deliverypipeline_about)
