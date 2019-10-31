@@ -123,7 +123,8 @@ After it finished you should be able to klick on Info in the list of your stages
 
 You can easily add more servers by simply duplicating the Deploy Stage and changing the IP address in the Environment properties to your new Server.
 
-This Video shows the function of the code an the toolchain running: https://www.youtube.com/watch?v=CiP9Lvk5480&feature=youtu.be
+## Conclusion
+By following this tutorial the IBM Toolchain can be used to connect to all kinds of servers by using the SSH connection standard.
+This Video shows the toolchain running and explains the function of the code in more detail: https://www.youtube.com/watch?v=CiP9Lvk5480&feature=youtu.be
 
-## More information
 If you want to know more about the IBM Delivery Pipeline and Toolchain you can find more information [here](https://cloud.ibm.com/docs/services/ContinuousDelivery?topic=ContinuousDelivery-deliverypipeline_about)
